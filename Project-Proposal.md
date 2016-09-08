@@ -24,6 +24,7 @@ WinaryCode, with an intentional 'a,' inspired by binary, will be a web applicati
         * Update their account credentials on their profile page
         * View the wines they have assessed  
         * View a map that pins where the wine location of the wines they have tasted are using the Google Maps API.
+        * Have access to the social media component (more detail under 'Social Media Component'). 
 
 * Administrator Features 
     * Once the Administrator is logged in, they will be able to 
@@ -32,5 +33,37 @@ WinaryCode, with an intentional 'a,' inspired by binary, will be a web applicati
         * View, Edit, and Remove wine bottle data from inventory 
         * Insert Aromas to be displayed 
 
+* Social Media Component 
+    * Open feed where newly tasted wines are posted, displaying user image, name, wine name, and assessment summary, namely the concluded wine score.   
+    * A side panel of users that displays their user image.
+    * Upon clicking the user image on panel, the user will be taken to that user's profile, where their tasting history is visible. 
+    * Users can have a private or public account. If their account is private, their assessments will not be posted to the feed and their name and user image will not be displayed on user panel. 
+
+
 Risks: An image text detection library will be needed to make registering wine bottle data onto the inventory feasible with our time scope. We also need to get familiar with unfamiliar technologies and tools such as API's such as Facebook, Google Maps, and AWS Elastic Beanstalk. 
+
+##Project Goals 
+1. Anyone that logs onto the web application will be able to successfully fill out wine assessment form which includes:
+    - Register the wine they are tasting into the inventory by filling out form.
+    - (Stretch) Register wine by taking a picture and performing text recognition. 
+    - Search for the wine the are about to taste from inventory. 
+    - Store registered wine bottle data and assessment data onto the cloud storage successfully. 
+2. User will be able to create an account, log in, and log out with or without their Facebook account. 
+3. Registered user's tasting history will be visible 
+    - Make a username or password change on their profile. 
+    - View their tasting history 
+    - (Stretch) View their geographical pins on a map. 
+4. Administrator privileges will be implemented
+    - View every user's tasting history 
+    - View, Edit, and Remove wine bottle data from inventory 
+    - Insert Aromas to be displayed 
+5. (Stretch) Social Media component is functional 
+    - See other user's profile (including tasting history and map) 
+    - Open public feed is posting newly tasted wines
+    - Side Panel populating all users 
+
+## Flexibility 
+If project runs behind schedule: Some administrative functionality will be cut. 
+If project runs ahead of schedule: Stretch goals will be implemented  
+
 
