@@ -29,22 +29,8 @@ WinaryCode, with an intentional 'a,' inspired by binary, will be a web applicati
     * Once the Administrator is logged in, they will be able to 
         * Update their account credentials on their profile page
         * View everyone’s assessments
-        * View wine bottle data from inventory 
-        * Edit wine bottle data from inventory 
+        * View, Edit, and Remove wine bottle data from inventory 
         * Insert Aromas to be displayed 
 
-Risks: An image text detection library will be needed to make registering wine bottle data onto the inventory feasible with our time scope. 
-
-Facebook
-User Profile 
-View wines tasted
-Map illustrating tasting locations 
-Administrators page
-View everyone’s assessments
-View wine bottle data from inventory 
-Edit wine bottle data from inventory 
-Insert Aromas
-Search for wine 
-Register wine 
-With and without picture of label 
+Risks: An image text detection library will be needed to make registering wine bottle data onto the inventory feasible with our time scope. We also need to get familiar with unfamiliar technologies and tools such as API's such as Facebook, Google Maps, and AWS Elastic Beanstalk. 
 
