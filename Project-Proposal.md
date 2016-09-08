@@ -46,19 +46,29 @@ WinaryCode, with an intentional 'a,' inspired by binary, will be a web applicati
 Risks: An image text detection library will be needed to make registering wine bottle data onto the inventory feasible with our time scope. We also need to get familiar with unfamiliar technologies and tools such as API's such as Facebook, Google Maps, and AWS Elastic Beanstalk. 
 
 ##Midpoint Milestone Goals (10/27)
-If project is running behind schedule, we will delay the following features: Highlighted Query string in autosuggestion and Filtering searches by wine bottle meta data
+##Midpoint Milestone Goals (10/27)
+Anyone that logs onto the web application will be able to successfully fill out wine assessment form which includes:
+1. Register the wine they are tasting into the inventory by filling out form.
+2. (Stretch) Register wine by taking a picture and performing text recognition. 
+3. Search for the wine the are about to taste from inventory. 
+4. User will be able to create an account, log in, and log out 
+    - (Stretch) User will be able to use their Facebook account 
+5. Registered user's profile 
+    - Make a username or password change on their profile, upload user photo. 
+6. Store registered wine bottle data and assessment data onto the cloud storage successfully.
 
-If project is running ahead of schedule, we will begin the integration of Facebook's login API
+If project is running behind schedule, we will delay the following features: 
+    * Highlighted query string in populated autosuggestion.
+    * Filtering searches by wine bottle meta data
+
+If project is running ahead of schedule, we will begin the integration of Facebook's login API.
 
 ##Final Project Goals (12/5)
-1. Anyone that logs onto the web application will be able to successfully fill out wine assessment form which includes:
-    - Register the wine they are tasting into the inventory by filling out form.
-    - (Stretch) Register wine by taking a picture and performing text recognition. 
-    - Search for the wine the are about to taste from inventory. 
-    - Store registered wine bottle data and assessment data onto the cloud storage successfully. 
-2. User will be able to create an account, log in, and log out with or without their Facebook account. 
-3. Registered user's tasting history will be visible 
-    - Make a username or password change on their profile. 
+ 
+1. User will be able to create an account, log in, and log out 
+    - User will be able to use their Facebook account
+2. Keep a consistent look and feel on the GUI
+3. Registered user's profile 
     - View their tasting history 
     - (Stretch) View their geographical pins on a map. 
 4. Administrator privileges will be implemented
@@ -70,8 +80,9 @@ If project is running ahead of schedule, we will begin the integration of Facebo
     - Open public feed is posting newly tasted wines
     - Side Panel populating all users 
 
+If project is running behind schedule:
+If project is running ahead of schedule:
 
-## Technologies Used 
 * Apache server with REST Endpoints handled by PHP
    * We will be using an Apache server with PHP files that will be accessed through GET and POST HTTP requests.
    * PHP will handle the business logic and connect to the database.
