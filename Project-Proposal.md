@@ -66,7 +66,10 @@ Risks: An image text detection library will be needed to make registering wine b
 
 ## Technologies Used 
 * Apache server with REST Endpoints handled by PHP
-   -We will be using an Apache server with PHP files that will be accessed through GET and POST HTTP requests. 
+   * We will be using an Apache server with PHP files that will be accessed through GET and POST HTTP requests. 
+* AWS cloud services
+   * Our server and database will be hosted in AWS cloud services using the free tier educational option.
+
 
 
 ## Flexibility 
