@@ -16,7 +16,10 @@ WinaryCode, with an intentional 'a,' inspired by binary, will be a web applicati
 * Search Wine Being Tasted
     * A database will be populated with an inventory of wine that have been tasted, which can be queried to find wine being tasted. 
     * Search will use a query match, but not an exact match. If you are looking for a Chardonnay wine, you can search 'Chard' and see your wine, along with it's meta data shown. 
-    * Upon clicking on the wine, you will be able to take an assessment. 
+    * Populate autosuggestion as user is typing
+    * The query string will be highlighted on the list 
+    * Filter search by wine bottle by meta data 
+    * Upon clicking on the selected wine, you will be able to take an assessment. 
 
 *  User Features  
     * A user of the web application will have the option to create an account and log in with their Facebook account. 
