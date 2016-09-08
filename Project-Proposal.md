@@ -69,6 +69,13 @@ Risks: An image text detection library will be needed to make registering wine b
    * We will be using an Apache server with PHP files that will be accessed through GET and POST HTTP requests. 
 * AWS cloud services
    * Our server and database will be hosted in AWS cloud services using the free tier educational option.
+* Database
+   * MySQL is the main database option that will store the primary app data. 
+   * Data to be store will include 
+      * User login credentials 
+      * Wine details
+      * Wine assessments
+      * Wine ratings
 
 
 
