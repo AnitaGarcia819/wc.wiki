@@ -56,7 +56,6 @@ Risks: An image text detection library will be needed to make registering wine b
 6. Store registered wine bottle data and assessment data onto the cloud storage successfully.
 
 If project is running behind schedule, we will delay the following features:  
-
     * Highlighted query string in populated autosuggestion.
     * Filtering searches by wine bottle meta data
 
@@ -90,7 +89,6 @@ If project runs ahead of schedule: Stretch goals will be implemented
    * Our server and database will be hosted in AWS cloud services using the free tier educational option.
 * Database
    * MySQL is the main database option that will store the primary app data. 
-   * PHPMyAdmin will be used to visually interact with our database. 
    * Data to be store will include 
       * User login credentials 
       * Wine details
