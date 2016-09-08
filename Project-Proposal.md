@@ -81,6 +81,9 @@ Risks: An image text detection library will be needed to make registering wine b
 * Local User Login
    * Users will be able to create an individual profile.
    * User data will persist each time they come back to the app.
+*Search
+   * A search feature will match a query string.
+   *Auto suggestions will be displayed as the search query returns possible results.
 
 
 
