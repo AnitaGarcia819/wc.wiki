@@ -104,4 +104,5 @@ If project runs ahead of schedule: the Stretch goals above will be implemented, 
 * Third Party API 
    * Facebook log will be used for user login.
 
-
+##System Overview
+![alt text](https://github.com/AnitaGarcia819/wc/blob/master/overview.png "System Overview")
