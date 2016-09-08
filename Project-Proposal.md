@@ -104,6 +104,7 @@ If project runs ahead of schedule: Stretch goals will be implemented
 *Search
    * A search feature will match a query string.
    *Auto suggestions will be displayed as the search query returns possible results.
-
+*Third Party API 
+   * Facebook log will be used for user login.
 
 
