@@ -46,7 +46,6 @@ WinaryCode, with an intentional 'a,' inspired by binary, will be a web applicati
 Risks: An image text detection library will be needed to make registering wine bottle data onto the inventory feasible with our time scope. We also need to get familiar with unfamiliar technologies and tools such as API's such as Facebook, Google Maps, and AWS Elastic Beanstalk. 
 
 ##Midpoint Milestone Goals (10/27)
-##Midpoint Milestone Goals (10/27)
 Anyone that logs onto the web application will be able to successfully fill out wine assessment form which includes:
 1. Register the wine they are tasting into the inventory by filling out form.
 2. (Stretch) Register wine by taking a picture and performing text recognition. 
@@ -80,9 +79,10 @@ If project is running ahead of schedule, we will begin the integration of Facebo
     - Open public feed is posting newly tasted wines
     - Side Panel populating all users 
 
-If project is running behind schedule:
-If project is running ahead of schedule:
+If project runs behind schedule: Some administrative functionality will be cut. 
+If project runs ahead of schedule: Stretch goals will be implemented  
 
+##Technologies Used
 * Apache server with REST Endpoints handled by PHP
    * We will be using an Apache server with PHP files that will be accessed through GET and POST HTTP requests.
    * PHP will handle the business logic and connect to the database.
@@ -104,11 +104,5 @@ If project is running ahead of schedule:
    * A search feature will match a query string.
    *Auto suggestions will be displayed as the search query returns possible results.
 
-
-
-
-## Flexibility 
-If project runs behind schedule: Some administrative functionality will be cut. 
-If project runs ahead of schedule: Stretch goals will be implemented  
 
 
