@@ -77,6 +77,7 @@ If project is running ahead of schedule, we will begin the integration of Facebo
     - Side Panel populating all users 
 
 If project runs behind schedule: Some administrative functionality will be cut, such as viewing wine bottle data from inventory, editing wine bottle data from inventory, and inserting aromas. 
+
 If project runs ahead of schedule: the Stretch goals above will be implemented, and we would implement a feature, which we call bottle recognition, where users are able to take photos of wine bottles as an alternate way to submit information for wine. 
 
 ##Technologies Used
