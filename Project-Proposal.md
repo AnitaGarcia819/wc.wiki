@@ -55,11 +55,7 @@ Risks: An image text detection library will be needed to make registering wine b
     - Make a username or password change on their profile, upload user photo. 
 6. Store registered wine bottle data and assessment data onto the cloud storage successfully.
 
-If project is running behind schedule, we will delay the following features:  
-    * Highlighted query string in populated autosuggestion.  
-
-    * Filtering searches by wine bottle meta data  
-
+If project is running behind schedule, we will delay the following features:Highlighted query string in populated autosuggestion, and filtering searches by wine bottle meta data  
 
 If project is running ahead of schedule, we will begin the integration of Facebook's login API.
 
