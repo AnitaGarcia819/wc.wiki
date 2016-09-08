@@ -46,7 +46,6 @@ WinaryCode, with an intentional 'a,' inspired by binary, will be a web applicati
 Risks: An image text detection library will be needed to make registering wine bottle data onto the inventory feasible with our time scope. We also need to get familiar with unfamiliar technologies and tools such as API's such as Facebook, Google Maps, and AWS Elastic Beanstalk. 
 
 ##Midpoint Milestone Goals (10/27)
-* Anyone that logs onto the web application will be able to successfully fill out wine assessment form which includes:
 1. Register the wine they are tasting into the inventory by filling out form.
 2. (Stretch) Register wine by taking a picture and performing text recognition. 
 3. Search for the wine the are about to taste from inventory. 
