@@ -90,6 +90,7 @@ If project runs ahead of schedule: Stretch goals will be implemented
    * Our server and database will be hosted in AWS cloud services using the free tier educational option.
 * Database
    * MySQL is the main database option that will store the primary app data. 
+   * PHPMyAdmin will be used to visually interact with our database. 
    * Data to be store will include 
       * User login credentials 
       * Wine details
