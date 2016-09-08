@@ -76,6 +76,12 @@ Risks: An image text detection library will be needed to make registering wine b
       * Wine details
       * Wine assessments
       * Wine ratings
+* Web client
+   * The web client will be created using Google’s Polymer as a framework utilizing Web Components/HTML/Javascript/CSS. 
+* Local User Login
+   * Users will be able to create an individual profile.
+   * User data will persist each time they come back to the app.
+
 
 
 
