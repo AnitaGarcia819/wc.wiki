@@ -1,7 +1,7 @@
 #WinaryCode
 
 ###Summary 
-WinaryCode, with an intentional 'a,' inspired by binary, will be a web application where wine experts, buyers, makers and consumers can fill out a wine assessment virtually, as opposed to physical paper. WinaryCode will be used during wine tastings, where the user provides an analytical sensory evaluation of the wine, such as appearance, smell, and taste. Each user will be required to have an account that grants them access to their profile, assess wine, and the ability to keep record of the wines they have assessed, while an administrator will have visibility to all of the user's assessments. 
+WinaryCode(wc), with an intentional 'a,' inspired by binary, will be a web application where wine experts, buyers, makers and consumers can fill out a wine assessment virtually, as opposed to physical paper. WinaryCode will be used during wine tastings, where the user provides an analytical sensory evaluation of the wine, such as appearance, smell, and taste. Each user will be required to have an account that grants them access to their profile, assess wine, and the ability to keep record of the wines they have assessed, while an administrator will have visibility to all of the user's assessments. Wc will be a web based application with mobile device capabilities. 
 
 ##Functionality 
 * Fill Out Wine Assessment Form 
@@ -98,7 +98,7 @@ If project runs ahead of schedule: the Stretch goals above will be implemented, 
 * Local User Login
    * Users will be able to create an individual profile.
    * User data will persist each time they come back to the app.
-* Search
+* Search (using MySQL)
    * A search feature will match a query string.
    * Auto suggestions will be displayed as the search query returns possible results.
 * Third Party API 
