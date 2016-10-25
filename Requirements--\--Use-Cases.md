@@ -1,6 +1,5 @@
-### Project use cases
-
-https://docs.google.com/spreadsheets/d/1ZTbVIFdA3PT8v325w0M57knpkFEbyoaQh_PiqgCZRzI/edit#gid=1476769234
+### Project Requirements + Use Cases
+https://docs.google.com/a/csumb.edu/document/d/1bRaT85XYlD8VDKzIOz1BuEkLy_VmsEldO4KK0gEAcDo/edit?usp=sharing
 
 ### Expanded Use Cases
 
