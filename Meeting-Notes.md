@@ -1,4 +1,70 @@
-# 9/23/16
+##10/23/16
+### Agenda 
+Red form connect to db (Anita) 
+White form connect to db (Miriam) 
+Submit code for code review 
+Search functionality (Daniel)
+
+##10/20/16
+### Agenda 
+Red form connect to db (Anita) 
+Local set up (Miriam + Mason) 
+Daniel - Search -- Direct search to form 
+Wine Styles
+White: Sparkling White, Still White, Fortified White
+Red: Dessert,Fortified Red Still Red, Still Rosé, Sparkling Rosé
+
+##10/19/16
+### Agenda 
+Register wine 
+Local set up (Miriam + Mason) 
+
+##10/13/16
+### Agenda 
+Refactor 
+Move to older version of Polymer
+Merge Code
+Connect to DB 
+Standup 
+ ← line → 
+Workflow 
+Test tools to be used
+
+##10/9/16
+### Agenda 
+Test db configuration 
+Handle POST
+Wine form
+Stand up
+Set up local env
+1) Set up php my admin 
+       + On C9 or (X)AMP
+2) Create a db named 'wc_db'
+3) import the sql file attached
+//Walkthrough our workflow 
+
+##10/2/16
+### Agenda 
+Establish master workflow 
+Local directory to aws AND github
+Upload database on Linux
+
+
+##9/29/16
+### Agenda 
+Kickstart 
+Understand code structure 
+Each person’s go to folders
+Workflow
+Connect 
+Polymer starter code push on GitHub 
+How to use phpmyadmin 
+Import mySql 
+sudo yum install -y httpd24 php56 mysql55-server php56-mysqlnd
+http://my.public.dns.amazonaws.com/phpinfo.php
+Set up Phabricator 
+
+##9/23/16
 ### Agenda 
 __Review requirement priority  
 __Review user stories assignment and deadlines  
