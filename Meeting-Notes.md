@@ -1,9 +1,13 @@
 ##10/23/16
 ### Agenda 
-Red form connect to db (Anita) 
-White form connect to db (Miriam) 
-Submit code for code review 
-Search functionality (Daniel)
+Red form connect to db (Anita  
+
+White form connect to db (Miriam)   
+
+Submit code for code review  
+
+Search functionality (Daniel)  
+
 
 ##10/20/16
 ### Agenda 
