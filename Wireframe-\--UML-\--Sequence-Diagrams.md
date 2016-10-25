@@ -4,7 +4,7 @@
 ## UMLS
 (1) https://drive.google.com/a/csumb.edu/file/d/0B1LM-M9PeoSYcjI3WVZiVmxZSkE/view?usp=sharing
 
-## Sequence Diagrams 
+## Sequence Diagrams  
 1. Look at other user's wine history 
 https://drive.google.com/a/csumb.edu/file/d/0B1LM-M9PeoSYXzZJZGZuUTB4QVk/view?usp=sharing  
 2. User registration 
