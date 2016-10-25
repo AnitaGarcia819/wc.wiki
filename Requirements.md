@@ -1,1 +1,2 @@
-![Table of project requirments](https://drive.google.com/file/d/0B1LM-M9PeoSYRDZScC1md1BLOFk/view?usp=sharing)
+### Project Requirments 
+https://docs.google.com/a/csumb.edu/spreadsheets/d/1ZTbVIFdA3PT8v325w0M57knpkFEbyoaQh_PiqgCZRzI/edit?usp=sharing
