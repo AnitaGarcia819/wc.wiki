@@ -7,12 +7,12 @@ Search functionality (Daniel)
 
 ##10/20/16
 ### Agenda 
-Red form connect to db (Anita) 
-Local set up (Miriam + Mason) 
-Daniel - Search -- Direct search to form 
-Wine Styles
-White: Sparkling White, Still White, Fortified White
-Red: Dessert,Fortified Red Still Red, Still Rosé, Sparkling Rosé
+Red form connect to db (Anita)  
+Local set up (Miriam + Mason)  
+Daniel - Search -- Direct search to form  
+Wine Styles:  
+White: Sparkling White, Still White, Fortified White  
+Red: Dessert,Fortified Red Still Red, Still Rosé, Sparkling Rosé  
 
 ##10/19/16
 ### Agenda 
