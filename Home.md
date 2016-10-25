@@ -1,1 +1,0 @@
-Balsamiq Wireframe: [https://csumb.mybalsamiq.com/projects/winebuyers/grid](https://csumb.mybalsamiq.com/projects/winebuyers/grid)
