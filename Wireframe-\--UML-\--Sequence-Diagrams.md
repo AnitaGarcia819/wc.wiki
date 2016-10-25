@@ -5,4 +5,4 @@
 -- Still being graded
 
 ## Sequence Diagrams 
--- Still being graded
+(2) https://docs.google.com/a/csumb.edu/document/d/19JcLkaPNOs4HtV_a-iSraDP1YEgaAINyenRv1dFQlz8/edit?usp=sharing
