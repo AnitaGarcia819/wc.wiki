@@ -2,7 +2,8 @@
 1. Search wine   
 2. Register new wine  
 https://drive.google.com/a/csumb.edu/file/d/0B1LM-M9PeoSYbEpyNWFMSndpSHdQME1wVWNDLURnemR6X3pZ/view?usp=sharing
-3. Global social media feed   
+3. Global social media feed 
+4. Wine assessment   
 [https://csumb.mybalsamiq.com/projects/winebuyers/grid](https://csumb.mybalsamiq.com/projects/winebuyers/grid)
 
 
