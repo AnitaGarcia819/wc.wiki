@@ -8,7 +8,8 @@ https://drive.google.com/a/csumb.edu/file/d/0B1LM-M9PeoSYbEpyNWFMSndpSHdQME1wVWN
 
 
 ## UMLS
-(1) https://drive.google.com/a/csumb.edu/file/d/0B1LM-M9PeoSYcjI3WVZiVmxZSkE/view?usp=sharing
+1. Assessment, User, Red Assessment, White Assessment  
+https://drive.google.com/a/csumb.edu/file/d/0B1LM-M9PeoSYcjI3WVZiVmxZSkE/view?usp=sharing
 
 ## Sequence Diagrams  
 1. Look at other user's wine history   
