@@ -1,8 +1,8 @@
 ## Wireframes 
-1. Search wine 
-2. Register new wine
+1. Search wine   
+2. Register new wine  
 https://drive.google.com/a/csumb.edu/file/d/0B1LM-M9PeoSYbEpyNWFMSndpSHdQME1wVWNDLURnemR6X3pZ/view?usp=sharing
-3. Global social media feed 
+3. Global social media feed   
 [https://csumb.mybalsamiq.com/projects/winebuyers/grid](https://csumb.mybalsamiq.com/projects/winebuyers/grid)
 
 
@@ -15,6 +15,6 @@ https://drive.google.com/a/csumb.edu/file/d/0B1LM-M9PeoSYXzZJZGZuUTB4QVk/view?us
 2. User registration 
 3. User login  
 https://docs.google.com/a/csumb.edu/document/d/19JcLkaPNOs4HtV_a-iSraDP1YEgaAINyenRv1dFQlz8/edit?usp=sharing
-4. Register new wine 
-5. Search Wine 
+4. Register new wine   
+5. Search Wine   
 https://drive.google.com/a/csumb.edu/file/d/0B1LM-M9PeoSYNVp3ejVXSW10Nno1UVZKMWJLWjBBT1YtR2JN/view?usp=sharing
