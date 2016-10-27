@@ -10,6 +10,8 @@ https://drive.google.com/a/csumb.edu/file/d/0B1LM-M9PeoSYbEpyNWFMSndpSHdQME1wVWN
 ## UMLS
 1. Assessment, User, Red Assessment, White Assessment, Wine Bottle 
 https://drive.google.com/a/csumb.edu/file/d/0B1LM-M9PeoSYcjI3WVZiVmxZSkE/view?usp=sharing
+2. Profile Components  
+https://drive.google.com/a/csumb.edu/file/d/0B1LM-M9PeoSYWXRRNTJnZXFvVWlCcDNRV1RlU3N4amMtblhr/view?usp=sharing
 
 ## Sequence Diagrams  
 1. Look at other user's wine history   
@@ -20,3 +22,5 @@ https://docs.google.com/a/csumb.edu/document/d/19JcLkaPNOs4HtV_a-iSraDP1YEgaAINy
 4. Register new wine   
 5. Search Wine   
 https://drive.google.com/a/csumb.edu/file/d/0B1LM-M9PeoSYNVp3ejVXSW10Nno1UVZKMWJLWjBBT1YtR2JN/view?usp=sharing
+6. Edit Profile  
+https://drive.google.com/a/csumb.edu/file/d/0B1LM-M9PeoSYQTRyTUFjaXloY2drYWszOV83dl9abTh5X3p3/view?usp=sharing 
