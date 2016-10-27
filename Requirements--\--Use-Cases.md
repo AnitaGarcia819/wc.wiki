@@ -11,4 +11,4 @@ https://docs.google.com/a/csumb.edu/document/d/1lVpGsGxSIlZ_qLxIhCa6z9My3JnMNGbb
 #### Use Case - 3: Search for Wine 
 \<Daniel's link here>
 #### Use Case - 4: View All Wine History 
-\<Miriam's link here> 
+https://docs.google.com/document/d/1hFWWIIgljxVI0vFeTL-6vTBKOHVCGf8KDQM_yCAVL1A/edit
