@@ -7,7 +7,7 @@ https://docs.google.com/a/csumb.edu/document/d/1bRaT85XYlD8VDKzIOz1BuEkLy_VmsEld
 https://docs.google.com/a/csumb.edu/document/d/1lVpGsGxSIlZ_qLxIhCa6z9My3JnMNGbbu3CSfDzAPmw/edit?usp=sharing
 
 #### Use Case - 2: Create User Account 
-\<Mason's link here> 
+https://docs.google.com/a/csumb.edu/document/d/1YVljBbhABChbo2ECoY9jK6WXB7gnjKtPHjt3riOq3t4/edit?usp=sharing
 #### Use Case - 3: Search for Wine 
 \<Daniel's link here>
 #### Use Case - 4: View All Wine History 
