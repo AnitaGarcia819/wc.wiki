@@ -1,1 +1,3 @@
-Welcome to the wc wiki!
+Midpoint Progress by percentages:
+
+1. Regist
