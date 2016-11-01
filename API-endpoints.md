@@ -6,14 +6,15 @@ This API will connect the web page to the database. It contains a function 'getD
 
 ## Get data 
 #### Red Aroma Values 
-This API will populate the the drop down tags in the red assessment form. 
+This API will return a json object of all red aromas from the table 'aromas.' It is called from index.php, where it is called. The values returned are used to populate the the drop down tags in the red assessment form. 
 #### >>White Aroma Values 
-This API will populate the the drop down tags in the white assessment form.
-#### >>Assess Wine
-This API will insert the assessment data into the assessment table.  
+This API will return a json object of all red aromas from the table 'aromas.' It is called from index.php, where it is called. The values returned are used to populate the the drop down tags in the white assessment form.
+
 
 ## Store data
- 
+#### >>Assess Wine
+This API is called from each wine assessment form, both the red and white. This API will insert the assessment data into the correct assessment table. 
+
 #### >>Register Wine
 This API will insert wine bottle data (Producer, Name, Region etc..) via the function insertBottle(). This function will place data into the database. There are other functions that we have associating with Wine Bottles, such as deleting and retrieving. 
 
