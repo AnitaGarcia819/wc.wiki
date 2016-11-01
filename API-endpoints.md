@@ -5,7 +5,10 @@
 This API will connect the web page to the database. It contains a function 'getDatabaseConnection()' that will return a connection to the database. 
 
 ## Get data 
-#### Red Aroma Values 
+#### >>Search 
+Sends an SQL query with user search query. This will search query against multiple field in the table 'wine_bottle' to retrieve the wine that the user is tasting. The result will be used on the home page. 
+
+#### >>Red Aroma Values 
 This API will return a json object of all red aromas from the table 'aromas.' It is called from index.php, where it is called. The values returned are used to populate the the drop down tags in the red assessment form. 
 #### >>White Aroma Values 
 This API will return a json object of all red aromas from the table 'aromas.' It is called from index.php, where it is called. The values returned are used to populate the the drop down tags in the white assessment form.
