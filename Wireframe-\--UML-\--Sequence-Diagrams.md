@@ -5,6 +5,13 @@ https://drive.google.com/a/csumb.edu/file/d/0B1LM-M9PeoSYbEpyNWFMSndpSHdQME1wVWN
 3. Global social media feed 
 4. Wine assessment   
 [https://csumb.mybalsamiq.com/projects/winebuyers/grid](https://csumb.mybalsamiq.com/projects/winebuyers/grid)
+5. Profile  
+6. Edit Profile   
+https://drive.google.com/a/csumb.edu/file/d/0B1LM-M9PeoSYTkdaNVZzU01BZms/view?usp=sharing  
+7. Sign up  
+8. Log in  
+https://drive.google.com/a/csumb.edu/file/d/0B1LM-M9PeoSYNW5CSnktWkNVRlU/view?usp=sharing  
+
 
 
 ## UMLS
