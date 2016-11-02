@@ -24,3 +24,6 @@ This API will insert wine bottle data (Producer, Name, Region etc..) via the fun
 #### >>Register User
 This API will insert User credentials into our database via the function via the insertUser(). This function takes parameters (Username, Password, Age, etc...) and inserts into our database. There are other associated functions, such as deleteUser() and isUser(), which delete users and verify that users exist, respectively.   
 
+## Modify Data 
+#### >> Update Profile  
+This API will allow the user to modify their account username or password. An SQL query will be ran to update their existing username or password to their new username or password.  
