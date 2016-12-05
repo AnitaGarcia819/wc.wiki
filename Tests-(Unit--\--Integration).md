@@ -1,3 +1,5 @@
+## Integration 
+
 ##Unit Testing
 
 **6 tests total, [Repo](https://github.com/AnitaGarcia819/wc/tree/master/tests)**  
