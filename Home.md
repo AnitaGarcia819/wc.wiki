@@ -2,7 +2,7 @@
 
 ### Teamwork  
 -- Meeting notes    
-(See meeting notes)
+(See meeting notes)  
 -- Pivotal Tracker  
 We used a google doc, as PT was too difficult to update and do what we wanted it to do. 
 
