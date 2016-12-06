@@ -6,6 +6,7 @@ http://csumbse.net/diffusion/18/
 ### Code Reviews (Final)
 Anita:  
 http://csumbse.net/R18:e5a525bd5071325d6cbca8802c2916b2f4c0dd49  
+
 http://csumbse.net/D659  
 
 Miriam:  
@@ -19,6 +20,10 @@ Daniel:
 
 Mason:  
 http://csumbse.net/D209 (Anita's Comment)
+
+http://csumbse.net/D302
+
+http://csumbse.net/D183
 
 ### 4 Code Reviews (Midpoint)
 [D65631]( https://reviews.facebook.net/D65631)
