@@ -1,10 +1,13 @@
 ### Product 
---Final Presentation
-[power point](goo.gl/uOZLNm)  
--- Web application on AWS
-[winary code ](goo.gl/THovvH)  
 -- Completion Summary  
-For our final goals, the team was able to accomplish everything with the exception of some admin features. Since our flexibility plan 
+1) For our final goals, the team was able to accomplish everything with the exception of some admin features. We decided to prioritize our stretch goal over some of our agreed upon tasks that fall under our flexibility omission plan. In our flexibility plan, we agreed to omit some admin features if we ran behind schedule. If we ran ahead of schedule, we decided to attend to our stretch social media component goals. Our actual work resulted on making the decision to prioritize our stretch goal over four admin features.  
+
+2) Percentage: 84% 
+
+--Final Presentation  
+[power point](goo.gl/uOZLNm)    
+-- Web application on AWS  
+[winary code ](goo.gl/THovvH) 
 
 
 ### Teamwork  
