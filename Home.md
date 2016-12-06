@@ -28,7 +28,7 @@ https://github.com/AnitaGarcia819/wc/commits/master
 ### Build + Deploy 
 -- Server  
 http://wcdeploy.csztpytway.us-west-1.elasticbeanstalk.com   
-(If it is off, please contact Anita Garcia at marianagarcia@csumb.edu to request for the instance to be turned on)
+(If it is off, please contact Anita Garcia at marianagarcia@csumb.edu to request for the instance to be turned on)  
 -- API  
 (see API endpoints)  
 -- Continuous Integration (Code Coverage)   
