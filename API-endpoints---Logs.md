@@ -1,4 +1,7 @@
-##WC APIs
+##WC APIs + Logs  
+
+## Logs  
+To access logs, a member of the teams need to log on to the AWS console, and download them. We are using error_logs to track website traffic.  
 
 ## Database configuration 
 #### >>Include DB
@@ -11,7 +14,13 @@ Sends an SQL query with user search query. This will search query against multip
 #### >>Red Aroma Values 
 This API will return a json object of all red aromas from the table 'aromas.' It is called from index.php, where it is called. The values returned are used to populate the the drop down tags in the red assessment form. 
 #### >>White Aroma Values 
-This API will return a json object of all red aromas from the table 'aromas.' It is called from index.php, where it is called. The values returned are used to populate the the drop down tags in the white assessment form.
+This API will return a json object of all red aromas from the table 'aromas.' It is called from index.php, where it is called. The values returned are used to populate the the drop down tags in the white assessment form.  
+#### >> Profile Assessment History  
+This API will return a json object that will return the assessment meta data for a specified user. This will be used to populate the user's profile wine assessment history table.  
+#### >> Assessment Info  
+This API will return a json object that will return the assessment meta data for all users. This will be used to populate the wine assessment history table in the admin's profile.  
+#### >> Complete Profile 
+This API will be called when a first time user of the system registers their account through Facebook. They still need to fill out some information, which gets stored to the registered user table via this end point.  
 
 
 ## Store data
