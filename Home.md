@@ -1,4 +1,9 @@
 ### Product 
+--link to presentationhttps://docs.google.com/presentation/d/1q69tr6StTvhqeYAbboiBl0a7DVbmlIXcxBTzRLB80E8/edit#slide=id.g19978cef48_0_5
+
+-- link to product
+goo.gl/THovvH
+
 
 ### Teamwork  
 -- Meeting notes    
