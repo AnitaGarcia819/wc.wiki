@@ -6,7 +6,7 @@ Implement logging
 -Search + Update Profile - Daniel    
 -Register user + Bottle - Mason
 -Assessment Info + Profile Assessment History - Miriam 
--Red + white Assessments - Anita 
+-Red + white Assessments - Anita     
 polish application to be ready to be turn in on 12/05/16  
 
 ##11/29/16 
