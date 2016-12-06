@@ -1,3 +1,14 @@
+##12/01/16 
+practice presentation -everyone
+Things to work over the weekend:    
+clean up code - everyone 
+Implement logging 
+-Search + Update Profile - Daniel    
+-Register user + Bottle - Mason
+-Assessment Info + Profile Assessment History - Miriam 
+-Red + white Assessments - Anita 
+polish application to be ready to be turn in on 12/05/16  
+
 ##11/29/16 
 ###Agenda 
 Work on  WC presentation -everyone   
