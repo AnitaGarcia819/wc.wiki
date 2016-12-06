@@ -9,7 +9,8 @@ http://csumbse.net/R18:e5a525bd5071325d6cbca8802c2916b2f4c0dd49
 http://csumbse.net/D659  
 
 Miriam:  
-
+http://csumbse.net/D445
+http://csumbse.net/D486
 Daniel:  
 
 Mason:  
