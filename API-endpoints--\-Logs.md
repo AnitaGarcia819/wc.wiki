@@ -1,5 +1,5 @@
 ## Logs  
-To access logs, a member of the teams need to log on to the AWS console, and download them. We are using error_logs to track website traffic.  
+To access logs, a member of the team needs to log on to the AWS elastic beanstalk console, and download them. We are using error_logs to track website traffic.  
 
 ## Database configuration 
 #### >>Include DB
