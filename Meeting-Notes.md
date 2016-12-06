@@ -1,3 +1,11 @@
+##11/29/16 
+###Agenda 
+Work on  WC presentation -everyone   
+Fixed minor bugs   
+ -paging and Wine table - Miriam 
+ -social stream - Mason, Anita
+ -Display table grid with all users - Daniel 
+
 ##11/22/16
 ###Agenda
 Work on Admin profile - Miriam  
