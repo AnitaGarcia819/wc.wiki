@@ -1,3 +1,12 @@
+##11/22/16
+##Agenda
+Work on Admin profile - Miriam
+-create tables and api to display user assessments
+-create tables and api to display wine inventory 
+Work on the user profile -Anita 
+-display the user's assessment
+work on looks and consistency throughout the application - Mason & Daniel  
+ 
 ##11/03/16
 ### Agenda 
 Develop form to complete user registration when using Facebook Login (Mason + Daniel)   
