@@ -1,8 +1,8 @@
 ##12/01/16 
-practice presentation -everyone
-Things to work over the weekend:    
-clean up code - everyone 
-Implement logging 
+practice presentation -everyone   
+Things to work over the weekend:       
+clean up code - everyone    
+Implement logging    
 -Search + Update Profile - Daniel    
 -Register user + Bottle - Mason
 -Assessment Info + Profile Assessment History - Miriam 
