@@ -1,11 +1,10 @@
 ### Product 
---link to Final Presentation
-
-[power point](https://docs.google.com/presentation/d/1q69tr6StTvhqeYAbboiBl0a7DVbmlIXcxBTzRLB80E8/edit#slide=id.g19978cef48_0_5)
-
--- link to product
-
-[winary code ](goo.gl/THovvH)
+--Final Presentation
+[power point](goo.gl/uOZLNm)  
+-- Web application on AWS
+[winary code ](goo.gl/THovvH)  
+-- Completion Summary  
+For our final goals, the team was able to accomplish everything with the exception of some admin features. Since our flexibility plan 
 
 
 ### Teamwork  
