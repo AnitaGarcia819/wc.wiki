@@ -1,3 +1,10 @@
+##11/03/16
+### Agenda 
+Develop form to complete user registration when using Facebook Login (Mason + Daniel)
+Merge code for whole group (everyone)
+Integration Testing assignments(everyone)
+Next meeting time
+
 ##10/23/16
 ### Agenda 
 Red form connect to db (Anita  
