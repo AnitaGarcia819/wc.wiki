@@ -61,17 +61,17 @@ If project is running ahead of schedule, we will begin the integration of Facebo
 
 ##Final Project Goals (12/5)
 
-1. User will be able to create an account, log in, and log out 
+1. User will be able to create an account, log in, and log out  100%
     - User will be able to use their Facebook account
-2. Keep a consistent look and feel on the GUI
-3. Registered user's profile 
+2. Keep a consistent look and feel on the GUI 100%
+3. Registered user's profile 100%
     - View their tasting history 
     - (Stretch) View their geographical pins on a map. 
-4. Administrator privileges will be implemented
+4. Administrator privileges will be implemented 20%
     - View every user's tasting history 
     - View, Edit, and Remove wine bottle data from inventory 
     - Insert Aromas to be displayed 
-5. (Stretch) Social Media component is functional 
+5. (Stretch) Social Media component is functional 100%
     - See other user's profile (including tasting history and map) 
     - Open public feed is posting newly tasted wines
     - Side Panel populating all users 
