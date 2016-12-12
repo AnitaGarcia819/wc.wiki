@@ -5,9 +5,9 @@
 2) Percentage: 84% 
 
 --Final Presentation  
-[power point](goo.gl/uOZLNm)    
+goo.gl/uOZLNm  
 -- Web application on AWS  
-[winary code ](goo.gl/THovvH) 
+goo.gl/THovvH  
 
 
 ### Teamwork  
